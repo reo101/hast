@@ -1,0 +1,7 @@
+[package]
+name = "hast"
+version = "0.1.0"
+edition = "2024"
+description = "Haskell-style Functor, Applicative and Monad traits for Rust"
+license = "EUPL-1.2"
+publish = false
